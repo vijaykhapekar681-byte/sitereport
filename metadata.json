@@ -1,0 +1,6 @@
+{
+  "name": "MineMS",
+  "description": "Coal Mine Management System (MineMS) with real-time Google Sheets sync, comprehensive dashboards, and custom reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
